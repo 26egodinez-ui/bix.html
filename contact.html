@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | King Huarache</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="contact">
+  <header class="site-header">
+    <div class="brand-row">
+      <a class="brand" href="index.html">King Huarache</a>
+      <div class="lang-switch">
+        <span id="langLabel">EN</span>
+        <button id="toggleLang" aria-label="Toggle language">ES</button>
+      </div>
+    </div>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="index.html" data-i18n="common.nav.home" class="nav-link">Home</a>
+      <a href="menu.html" data-i18n="common.nav.menu" class="nav-link">Menu</a>
+      <a href="gallery.html" data-i18n="common.nav.gallery" class="nav-link">Gallery</a>
+      <a href="contact.html" data-i18n="common.nav.contact" class="nav-link active">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero small-hero">
+      <div class="page-hero-copy">
+        <p class="eyebrow" data-i18n="contact.hero.subtitle">Find us in the heart of Garden Grove</p>
+        <h1 data-i18n="contact.hero.title">Visit King Huarache today.</h1>
+        <p data-i18n="contact.hero.description">Click to call, browse our hours, or get directions to 12931 Nelson St.</p>
+      </div>
+    </section>
+
+    <section class="contact-grid">
+      <div class="contact-card">
+        <h2 data-i18n="contact.info.title">Contact & Hours</h2>
+        <p><strong data-i18n="contact.info.addressLabel">Address:</strong> <span data-i18n="contact.info.address">12931 Nelson St, Garden Grove, CA</span></p>
+        <p><strong data-i18n="contact.info.phoneLabel">Phone:</strong> <a href="tel:+17145915330">(714) 591-5330</a></p>
+        <p><strong data-i18n="contact.info.hoursTitle">Hours:</strong></p>
+        <ul>
+          <li data-i18n="contact.info.hours.mon">Mon–Sat 10:30 AM – 7:00 PM</li>
+          <li data-i18n="contact.info.hours.wed">Wed until 6:00 PM</li>
+          <li data-i18n="contact.info.hours.sun">Sunday Closed</li>
+        </ul>
+      </div>
+      <div class="map-card">
+        <iframe
+          title="Google map for King Huarache Garden Grove"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3323.226335752178!2d-117.96892568480048!3d33.75402958072033!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80dce174ca3ee61d%3A0x3cee615ea5026d18!2s12931%20Nelson%20St%2C%20Garden%20Grove%2C%20CA%2092816!5e0!3m2!1sen!2sus!4v1700000000000"
+          allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 King Huarache — Garden Grove, CA</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
